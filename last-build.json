@@ -1,11 +1,11 @@
 {
-  "upstream_sha": "292fe1c6df8d1ccd2f1e0532b566ef4217423985",
+  "upstream_sha": "7694d955b1ed021d31e9e70d999d1302fee890cf",
   "inputs_hash": "a6aa8a314e34cd5a48fbc713a406be9baa87842cabb2d2fd0d99bffca5b6afbb",
-  "patch_repository_sha": "104bc8cf55690c67f82b256554e7f9a0fb9b6fca",
-  "version_name": "2.26.0alpha16",
-  "version_code": 322600116,
-  "release_tag": "v2.26.0alpha16-noduck-292fe1c6-40-1",
+  "patch_repository_sha": "0a5d9f4916f7cad0bbb908d189ee986632c4d3ae",
+  "version_name": "2.26.0alpha17",
+  "version_code": 322600117,
+  "release_tag": "v2.26.0alpha17-noduck-7694d955-41-1",
   "certificate_sha256": "0a8ebeea7a7d04f21a737debedfb0b2ec439c84936e4bb69dc7f14894f0be42a",
-  "apk_sha256": "2bd4b91095cf6ba3d89cee08601542cad9827c50309460c0c043a2129ccc1d35",
-  "built_at": "2026-12-06T10:31:46.202859+00:00"
+  "apk_sha256": "5a3810fb4e922b25ee013987f47a15df12fa30bc544d8fcb1197e2eae481acc3",
+  "built_at": "2026-12-07T11:40:58.371348+00:00"
 }
